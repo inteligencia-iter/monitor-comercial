@@ -1,544 +1,8 @@
 {
-  "gerado_em": "2026-11-23T18:10:41-03:00",
+  "gerado_em": "2026-11-30T19:23:26-03:00",
   "modo": "deterministico (custo zero)",
-  "total": 398,
+  "total": 412,
   "eventos": [
-    {
-      "id": 496524,
-      "titulo": "ICEC World Congresses & Council Meetings",
-      "slug": "icec-world-congresses-council-meetings",
-      "data_inicio": "2026-11-23 09:00:00",
-      "data_fim": "2026-11-26 09:00:00",
-      "descricao": "O ICEC World Congress reúne engenheiros, pesquisadores, gestores de projetos, especialistas em custos, representantes da indústria e integrantes das associações vinculadas ao International Cost Engineering Council. A programação promove a troca internacional de experiências sobre planejamento, orçamento, controle de custos, gerenciamento de riscos, produtividade, infraestrutura e novas tecnologias aplicadas à gestão de projetos. A edição de 2026 contará com conteúdo técnico, debates e oportunidades de relacionamento entre profissionais brasileiros e estrangeiros. Dia aberto ao público 24/11.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/icec-world-congresses-council-meetings/",
-      "site_oficial": "https://www.sympla.com.br/evento/icec-world-congress-2026/3509704",
-      "local": null,
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "sem_contato"
-      },
-      "inteligencia": {
-        "segmento": "Ciência / Acadêmico",
-        "porte_estimado": "grande",
-        "porte_justificativa": "Evento internacional, 4 dias.",
-        "publico_alvo": "pesquisadores e academia",
-        "empresas_citadas": [
-          "ICEC"
-        ],
-        "angulo_comercial": "Evento de ciência de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
-        "relevancia_b2b": 80,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-09-21",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 494311,
-      "titulo": "II Seminário de Estudos sobre o Estado do Rio de Janeiro",
-      "slug": "ii-seminario-de-estudos-sobre-o-estado-do-rio-de-janeiro",
-      "data_inicio": "2026-11-24 09:00:00",
-      "data_fim": "2026-11-26 09:00:00",
-      "descricao": "Com o tema “Pensando o território fluminense”, o II Seminário de Estudos sobre o Estado do Rio de Janeiro (II SEERJ) tem como objetivo reunir a comunidade técnico-científica das instituições de ensino e pesquisa localizadas no território fluminense, a fim de promover debates com a sociedade civil sobre os desafios impostos ao desenvolvimento socioeconômico, cultural, político e ambiental do estado do Rio de Janeiro. O seminário acontecerá de 24 a 26 de novembro no Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ). Nesses dias, serão realizadas palestras em mesas compostas por especialistas convidados e, ainda, sessões temáticas organizadas com base em trabalhos selecionados pela Comissão Científica do evento.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/ii-seminario-de-estudos-sobre-o-estado-do-rio-de-janeiro/",
-      "site_oficial": "https://friperj.rio/ii-seerj/",
-      "local": "CEFET/RJ",
-      "contato": {
-        "emails": [
-          "friperj@friperj.rio"
-        ],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "friperj"
-        ],
-        "status": "coletado"
-      },
-      "inteligencia": {
-        "segmento": "Ciência / Acadêmico",
-        "porte_estimado": "médio",
-        "porte_justificativa": "Duração de 3 dias.",
-        "publico_alvo": "pesquisadores e academia",
-        "empresas_citadas": [],
-        "angulo_comercial": "Evento de ciência de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
-        "relevancia_b2b": 50,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 495715,
-      "titulo": "Cities of Tomorrow 2026",
-      "slug": "cities-of-tomorrow-2026",
-      "data_inicio": "2026-11-25 09:00:00",
-      "data_fim": "2026-11-26 09:00:00",
-      "descricao": "O Cities of Tomorrow 2026, da Assespro.Rio, é um evento voltado à discussão sobre o futuro das cidades, inovação urbana e tecnologia aplicada à gestão pública e privada. A proposta é reunir empresas de tecnologia, gestores públicos, especialistas, startups, lideranças do setor produtivo e representantes de instituições para debater soluções digitais capazes de tornar as cidades mais inteligentes, eficientes, sustentáveis e conectadas. A programação deve abordar temas como cidades inteligentes, mobilidade urbana, governo digital, infraestrutura tecnológica, dados, inteligência artificial, segurança, conectividade, sustentabilidade, energia, inovação pública e transformação digital dos serviços urbanos. O evento tem perfil corporativo e institucional, funcionando como espaço de conteúdo, relacionamento e geração de oportunidades entre empresas de TIC, governo e organizações interessadas no desenvolvimento urbano.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/cities-of-tomorrow-2026/",
-      "site_oficial": "https://assespro.rio/citiesoftomorrow2026",
-      "local": "Centro de Convenções RB1",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "assespro"
-        ],
-        "status": "erro"
-      },
-      "inteligencia": {
-        "segmento": "Energia / Óleo e Gás",
-        "porte_estimado": "médio",
-        "porte_justificativa": "Duração de 2 dias.",
-        "publico_alvo": "engenheiros, operadoras e cadeia de óleo e gás",
-        "empresas_citadas": [],
-        "angulo_comercial": "Evento de energia de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
-        "relevancia_b2b": 50,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496420,
-      "titulo": "Congresso Brasileiro de Medicina de Emergência 2026",
-      "slug": "congresso-brasileiro-de-medicina-de-emergencia-2026",
-      "data_inicio": "2026-11-25 09:00:00",
-      "data_fim": "2026-11-28 09:00:00",
-      "descricao": "🩺 CBMEDE 2026 – Congresso Brasileiro de Medicina de Emergência De 25 a 28 de novembro de 2026, o Rio de Janeiro recebe o X Congresso Brasileiro de Medicina de Emergência – Adulto e Pediátrica (CBMEDE 2026). O evento reunirá profissionais e especialistas de todo o país para quatro dias de atualização científica, troca de experiências, palestras, workshops e atividades práticas na área de medicina de emergência. 📍 Local: Windsor Barra Hotel – Barra da Tijuca, Rio de Janeiro.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/congresso-brasileiro-de-medicina-de-emergencia-2026/",
-      "site_oficial": "https://cbmede2026.com.br/",
-      "local": "Centro de Convenções & Hotéis Windsor",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "cbmede2026"
-        ],
-        "status": "sem_contato"
-      },
-      "inteligencia": {
-        "segmento": "Saúde / Geral",
-        "porte_estimado": "grande",
-        "porte_justificativa": "Evento internacional, 4 dias.",
-        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
-        "empresas_citadas": [],
-        "angulo_comercial": "Evento de saúde de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
-        "relevancia_b2b": 80,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-09-14",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496421,
-      "titulo": "Festival Arpo Arte 2026",
-      "slug": "festival-arpo-arte-2026",
-      "data_inicio": "2026-11-25 09:00:00",
-      "data_fim": "2026-11-29 09:00:00",
-      "descricao": "ARPOARTE reúne arte popular e artesanato brasileiro no Píer Mauá O Rio de Janeiro recebe, de 25 a 29 de novembro de 2026, a primeira edição do ARPOARTE – Festival de Arte Popular e Artesanato Brasileiro. Realizado no Píer Mauá, o evento reunirá artesãos, mestres, associações e cooperativas de diferentes regiões do país. O público poderá conhecer e valorizar a diversidade da produção artesanal brasileira, com trabalhos que representam saberes tradicionais, identidades culturais e expressões contemporâneas. Uma oportunidade para descobrir peças autorais, apoiar os artesãos e celebrar a riqueza cultural do Brasil.",
-      "categoria": "culturais",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/festival-arpo-arte-2026/",
-      "site_oficial": "https://www.instagram.com/arpoarte.rio/",
-      "local": "Pier Mauá",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "nao_coletado"
-      },
-      "inteligencia": null,
-      "primeiro_visto": "2026-09-14",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496890,
-      "titulo": "XXI Assembleia Geral Intermediária da ODUCAL",
-      "slug": "xxi-assembleia-geral-intermediaria-da-oducal",
-      "data_inicio": "2026-11-25 09:00:00",
-      "data_fim": "2026-11-27 09:00:00",
-      "descricao": "A assembleia reúne reitores e lideranças de universidades católicas da América Latina e do Caribe para discutir educação superior e cooperação institucional. A programação inclui conferências, painéis e oficinas sobre gestão, internacionalização, comunicação e inteligência artificial, além de momentos deliberativos voltados à atuação conjunta das instituições integrantes da organização.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/xxi-assembleia-geral-intermediaria-da-oducal/",
-      "site_oficial": "https://eventos.puc-rio.br/oducal/programacao/detalhes/1351",
-      "local": "PUC RIO",
-      "contato": {
-        "emails": [
-          "asamblea.oducal@puc-rio.br"
-        ],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "eventos"
-        ],
-        "status": "coletado"
-      },
-      "inteligencia": {
-        "segmento": "Tecnologia / Inovação",
-        "porte_estimado": "grande",
-        "porte_justificativa": "Evento internacional, 3 dias.",
-        "publico_alvo": "profissionais de tecnologia, startups e investidores",
-        "empresas_citadas": [
-          "ODUCAL"
-        ],
-        "angulo_comercial": "Evento de tecnologia de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
-        "relevancia_b2b": 80,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-10-26",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496736,
-      "titulo": "23º Congresso Rio de Transportes",
-      "slug": "23o-congresso-rio-de-transportes",
-      "data_inicio": "2026-11-26 09:00:00",
-      "data_fim": "2026-11-27 09:00:00",
-      "descricao": "O Congresso Rio de Transportes reúne pesquisadores, profissionais, gestores públicos e empresas para discutir pesquisa e desenvolvimento no setor de transportes. Com realização híbrida no Museu do Amanhã, o encontro aproxima produção acadêmica e desafios profissionais, contribuindo para a troca de conhecimentos e o debate sobre mobilidade.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/23o-congresso-rio-de-transportes/",
-      "site_oficial": "https://www.riodetransportes.org.br/",
-      "local": "Museu do Amanhã",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "riodetransportes"
-        ],
-        "status": "sem_contato"
-      },
-      "inteligencia": {
-        "segmento": "Ciência / Acadêmico",
-        "porte_estimado": "médio",
-        "porte_justificativa": "Evento internacional, 2 dias.",
-        "publico_alvo": "pesquisadores e academia",
-        "empresas_citadas": [],
-        "angulo_comercial": "Evento de ciência de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
-        "relevancia_b2b": 60,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-10-12",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496734,
-      "titulo": "5º Congresso Internacional da ISESS — International Society of Endoscopic Spine Surgery",
-      "slug": "5o-congresso-internacional-da-isess-international-society-of-endoscopic-spine-surgery",
-      "data_inicio": "2026-11-27 09:00:00",
-      "data_fim": "2026-11-28 09:00:00",
-      "descricao": "O 5º Congresso Internacional da International Society of Endoscopic Spine Surgery — ISESS, que acontecerá pela primeira vez fora da Ásia. Durante dois dias, médicos, residentes, estudantes, pesquisadores e representantes da indústria participarão de conferências, mesas-redondas, apresentações de trabalhos científicos e debates sobre cirurgia endoscópica da coluna, técnicas minimamente invasivas, deformidades, tumores, trauma vertebral, complicações cirúrgicas e novas tecnologias. A programação também abordará inteligência artificial, robótica, navegação cirúrgica e realidade aumentada aplicadas ao tratamento da coluna.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/5o-congresso-internacional-da-isess-international-society-of-endoscopic-spine-surgery/",
-      "site_oficial": "https://sincol2026.softaliza.com.br/contato",
-      "local": "Windsor Marapendi Hotel",
-      "contato": {
-        "emails": [
-          "contato@eventosincol.com.br"
-        ],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "sincol2026"
-        ],
-        "status": "coletado"
-      },
-      "inteligencia": {
-        "segmento": "Saúde / Oncologia",
-        "porte_estimado": "médio",
-        "porte_justificativa": "Evento internacional, 2 dias.",
-        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
-        "empresas_citadas": [
-          "ISESS"
-        ],
-        "angulo_comercial": "Evento de saúde de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
-        "relevancia_b2b": 70,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-10-12",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496735,
-      "titulo": "SINCOL 2026 — Simpósio Internacional de Coluna",
-      "slug": "sincol-2026-simposio-internacional-de-coluna",
-      "data_inicio": "2026-11-27 09:00:00",
-      "data_fim": "2026-11-28 09:00:00",
-      "descricao": "O SINCOL 2026 — Simpósio Internacional de Coluna celebrará os 20 anos do encontro reunindo especialistas em neurocirurgia, ortopedia e tratamentos das patologias da coluna vertebral. A edição será realizada conjuntamente com o 5º Congresso Internacional da International Society of Endoscopic Spine Surgery — ISESS, que acontecerá pela primeira vez fora da Ásia. Durante dois dias, médicos, residentes, estudantes, pesquisadores e representantes da indústria participarão de conferências, mesas-redondas, apresentações de trabalhos científicos e debates sobre cirurgia endoscópica da coluna, técnicas minimamente invasivas, deformidades, tumores, trauma vertebral, complicações cirúrgicas e novas tecnologias. A programação também abordará inteligência artificial, robótica, navegação cirúrgica e realidade aumentada aplicadas ao tratamento da coluna.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/sincol-2026-simposio-internacional-de-coluna/",
-      "site_oficial": "https://sincol2026.softaliza.com.br/contato",
-      "local": "Windsor Marapendi Hotel",
-      "contato": {
-        "emails": [
-          "contato@eventosincol.com.br"
-        ],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "sincol2026"
-        ],
-        "status": "coletado"
-      },
-      "inteligencia": {
-        "segmento": "Saúde / Neurologia",
-        "porte_estimado": "médio",
-        "porte_justificativa": "Evento internacional, 2 dias.",
-        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
-        "empresas_citadas": [
-          "SINCOL"
-        ],
-        "angulo_comercial": "Evento de saúde de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
-        "relevancia_b2b": 70,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-10-12",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 496889,
-      "titulo": "Rio Finance Meeting 2026",
-      "slug": "rio-finance-meeting-2026",
-      "data_inicio": "2026-11-27 09:00:00",
-      "data_fim": "2026-11-27 09:00:00",
-      "descricao": "O Rio Finance Meeting reúne pesquisadores, pós-graduandos e profissionais do mercado financeiro para apresentar estudos e discutir finanças. Organizado pela FGV EMAp em parceria com a COPPEAD/UFRJ, o encontro contempla temas como bancos, ativos, empresas, fintechs e finanças sustentáveis, com inscrições gratuitas e foco na colaboração entre academia e mercado.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/rio-finance-meeting-2026/",
-      "site_oficial": "https://emap.fgv.br/eventos/rio-finance-meeting-2026-rfm-2026",
-      "local": "FGV EMAp",
-      "contato": {
-        "emails": [
-          "emap@fgv.br",
-          "eventos.emap@fgv.br"
-        ],
-        "telefones": [
-          "+55 21 3799-5917",
-          "+55-21-3799-5917"
-        ],
-        "whatsapp": [],
-        "produtoras_inferidas": [
-          "emap"
-        ],
-        "status": "coletado"
-      },
-      "inteligencia": {
-        "segmento": "Finanças / Geral",
-        "porte_estimado": "pequeno",
-        "porte_justificativa": "Evento de um dia.",
-        "publico_alvo": "executivos financeiros, bancos e seguradoras",
-        "empresas_citadas": [],
-        "angulo_comercial": "Evento de finanças de pequeno porte. Oportunidade pontual de hospedagem e serviços; priorizar se houver contato direto.",
-        "relevancia_b2b": 40,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-10-26",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 495479,
-      "titulo": "Clássicos do Brasil 2026",
-      "slug": "classicos-do-brasil-2026",
-      "data_inicio": "2026-11-28 09:00:00",
-      "data_fim": "2026-12-06 09:00:00",
-      "descricao": "O Clássicos do Brasil é um festival musical focado em grandes nomes da música brasileira, discos clássicos, nostalgia musical, MPB, rock nacional, reggae brasileiro, samba e brasilidade. O projeto trabalha shows temáticos e apresentações dedicadas a álbuns históricos da música nacional. Dos dias 28/11 a 06/12 na Marina da Glória.",
-      "categoria": "culturais",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/classicos-do-brasil-2026/",
-      "site_oficial": "https://www.classicosdobrasilfestival.com.br/",
-      "local": "AXIA Marina da Glória",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "nao_coletado"
-      },
-      "inteligencia": null,
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 495090,
-      "titulo": "XXX Congresso Latino-Americano de Auditoria Interna – CLAI 2026",
-      "slug": "xxx-congresso-latino-americano-de-auditoria-interna-clai-2026",
-      "data_inicio": "2026-11-29 09:00:00",
-      "data_fim": "2026-12-01 09:00:00",
-      "descricao": "O CLAI conecta profissionais, lideranças e especialistas de toda a América Latina e de outros países, promovendo debates estratégicos sobre governança, gestão de riscos, controles internos, inovação e o futuro da auditoria interna em um ambiente cada vez mais complexo e dinâmico.",
-      "categoria": "corporativos",
-      "categoria_fonte": "heuristica",
-      "url_visitrio": "https://visitrio.com.br/evento/xxx-congresso-latino-americano-de-auditoria-interna-clai-2026/",
-      "site_oficial": "https://www.clai2026.com.br/",
-      "local": "Centro de Convenções & Hotéis Windsor",
-      "contato": {
-        "emails": [
-          "clai@iiabrasil.org.br"
-        ],
-        "telefones": [],
-        "whatsapp": [
-          "5511959330031"
-        ],
-        "produtoras_inferidas": [
-          "clai2026"
-        ],
-        "status": "coletado"
-      },
-      "inteligencia": {
-        "segmento": "Finanças / Geral",
-        "porte_estimado": "grande",
-        "porte_justificativa": "Evento internacional, 3 dias.",
-        "publico_alvo": "executivos financeiros, bancos e seguradoras",
-        "empresas_citadas": [
-          "CLAI"
-        ],
-        "angulo_comercial": "Evento de finanças de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
-        "relevancia_b2b": 80,
-        "_fonte": "heuristica"
-      },
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 495264,
-      "titulo": "FLA RUN 2026 – ETAPA II",
-      "slug": "fla-run-2026-etapa-ii",
-      "data_inicio": "2026-11-29 09:00:00",
-      "data_fim": "2026-11-29 09:00:00",
-      "descricao": "Torcedor Rubro-Negro, Após o grande sucesso da FLA RUN, a corrida oficial do Flamengo, no primeiro semestre, temos encontro marcado para novembro. Dia 29/11, nossa concentração flamenguista se reúne no Aterro do Flamengo, que estará repleto de atrações e energia contagiante.",
-      "categoria": "esportivos",
-      "categoria_fonte": "visitrio",
-      "url_visitrio": "https://visitrio.com.br/evento/fla-run-2026-etapa-ii/",
-      "site_oficial": "https://www.ticketsports.com.br/e/fla-run-2026-etapa-ii-86031",
-      "local": "Aterro do Flamengo",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "nao_coletado"
-      },
-      "inteligencia": null,
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 495713,
-      "titulo": "Desafio Energia Petrobras – Travessia – Rio de Janeiro 2026",
-      "slug": "desafio-energia-petrobras-travessia-rio-de-janeiro-2026",
-      "data_inicio": "2026-11-29 09:00:00",
-      "data_fim": "2026-11-29 09:00:00",
-      "descricao": "O Desafio Energia Petrobras é um projeto esportivo multimodal que conecta corrida de rua, passeio ciclístico e travessia aquática sob um mesmo conceito: transformar energia em movimento. Presente em diferentes cidades, o projeto integra esporte e ocupação urbana, incentivando hábitos de vida mais ativos por meio do movimento. Dia 29/11 . Local a definir.",
-      "categoria": "esportivos",
-      "categoria_fonte": "visitrio",
-      "url_visitrio": "https://visitrio.com.br/evento/desafio-energia-petrobras-travessia-rio-de-janeiro-2026/",
-      "site_oficial": "https://www.runningland.com.br/desafio-energia-petrobras-travessia-rio-de-janeiro-2026",
-      "local": "a definir. Data 29/11/2026 a 29/11/2026 Local A definir",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "nao_coletado"
-      },
-      "inteligencia": null,
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 495714,
-      "titulo": "T&F Experience – Etapa RJ 2026",
-      "slug": "tf-experience-etapa-rj",
-      "data_inicio": "2026-11-29 09:00:00",
-      "data_fim": "2026-11-29 09:00:00",
-      "descricao": "Voltar para T&F Experience Rio de Janeiro Sobre a Prova Porto Track&Field Experience Running é o jeito TFSports de colocar você em movimento com corridas que vão além do nosso tradicional circuito. Eventos que exploram todo o Brasil, passando por cidades grandes, pequenas, parques estaduais e outros destinos! Uma experiência única e diferenciada. Apresentamos o Porto Track&Field Experience Running | Porto Rio de Janeiro, que vai te levar para correr nas modalidades de 5km e 10km, em Copacabana, na cidade do Rio de Janeiro. Todos os participantes que concluírem a prova receberão medalha de participação. Premiados do 1º ao 5º na categoria Geral: feminino e masculino de 5km e 10km. CONSULTE VALORES E MAIS INFORMAÇÕES NO APP TFSPORTS",
-      "categoria": "esportivos",
-      "categoria_fonte": "visitrio",
-      "url_visitrio": "https://visitrio.com.br/evento/tf-experience-etapa-rj/",
-      "site_oficial": "https://www.tfsports.com.br/tf-experience/experience-185/",
-      "local": "Praia de Copacabana",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "nao_coletado"
-      },
-      "inteligencia": null,
-      "primeiro_visto": "2026-07-08",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
-    {
-      "id": 497045,
-      "titulo": "Corrida e Caminhada Piratas do Asfalto 2026",
-      "slug": "corrida-e-caminhada-piratas-do-asfalto-2026",
-      "data_inicio": "2026-11-29 09:00:00",
-      "data_fim": "2026-11-29 09:00:00",
-      "descricao": "Corrida e caminhada de 4 km no Parque Madureira, com caráter beneficente e arrecadação de alimentos em apoio aos projetos Coração Que Ajuda e Café na Tenda.",
-      "categoria": "esportivos",
-      "categoria_fonte": "visitrio",
-      "url_visitrio": "https://visitrio.com.br/evento/corrida-e-caminhada-piratas-do-asfalto-2026/",
-      "site_oficial": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADAS+PIRATAS+DO+ASFALTO-87552",
-      "local": "Parque de Madureira",
-      "contato": {
-        "emails": [],
-        "telefones": [],
-        "whatsapp": [],
-        "produtoras_inferidas": [],
-        "status": "nao_coletado"
-      },
-      "inteligencia": null,
-      "primeiro_visto": "2026-11-02",
-      "novo": false,
-      "no_feed": false,
-      "local_coletado": true
-    },
     {
       "id": 494721,
       "titulo": "Sustainable Industrial Processing Summit (SIPS 2026)",
@@ -773,10 +237,82 @@
       "local_coletado": true
     },
     {
+      "id": 497330,
+      "titulo": "Seminário Internacional Agrotóxicos, Tabaco e Controle do Câncer: diálogos sobre saúde, trabalho, ambiente e agroecologia 2026",
+      "slug": "seminario-internacional-agrotoxicos-tabaco-e-controle-do-cancer-dialogos-sobre-saude-trabalho-ambiente-e-agroecologia-2026",
+      "data_inicio": "2026-12-02 09:00:00",
+      "data_fim": "2026-12-04 09:00:00",
+      "descricao": "O seminário reúne profissionais, pesquisadores, estudantes e representantes sociais para discutir relações entre câncer, trabalho, ambiente e agroecologia. A programação aborda exposição a agrotóxicos, produção de tabaco, prevenção e promoção da saúde, com apresentação de pesquisas e troca de experiências voltadas ao desenvolvimento de ações de cuidado e proteção coletiva.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/seminario-internacional-agrotoxicos-tabaco-e-controle-do-cancer-dialogos-sobre-saude-trabalho-ambiente-e-agroecologia-2026/",
+      "site_oficial": "https://www.gov.br/inca/pt-br/assuntos/eventos/seminario-internacional-agrotoxicos-tabaco-e-controle-do-cancer-dialogos-sobre-saude-trabalho-ambiente-e-agroecologia",
+      "local": "INCA — Auditório Moacyr Santos Silva",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "gov"
+        ],
+        "status": "erro"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Oncologia",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Feira/convenção de grande formato.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de saúde de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497331,
+      "titulo": "IV Congresso das Administrativistas do IDARJ 2026",
+      "slug": "iv-congresso-das-administrativistas-do-idarj-2026",
+      "data_inicio": "2026-12-02 09:00:00",
+      "data_fim": "2026-12-03 09:00:00",
+      "descricao": "O encontro aborda Direito Administrativo, inteligência artificial e contratações públicas, aproximando conhecimentos e experiências relacionados ao tema. A proposta oferece um espaço de diálogo para profissionais, pesquisadores, estudantes e demais interessados, com discussões que conectam perspectivas de atuação e reflexão sobre os desafios apresentados pela área.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/iv-congresso-das-administrativistas-do-idarj-2026/",
+      "site_oficial": "https://www.even3.com.br/iv-congresso-das-administrativistas-do-instituto-de-direito-administrativo-do-rio-de-janeiro-idarj-807027/",
+      "local": "Auditório PGM-Rio",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Jurídico",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Evento internacional, 2 dias.",
+        "publico_alvo": "advogados, magistrados e departamentos jurídicos",
+        "empresas_citadas": [
+          "IDARJ"
+        ],
+        "angulo_comercial": "Evento de jurídico de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 60,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
       "id": 497001,
       "titulo": "PRO TOUR STU Rio de Janeiro 2026",
       "slug": "pro-tour-stu-rio-de-janeiro-2026",
-      "data_inicio": "2026-12-03 09:00:00",
+      "data_inicio": "2026-12-04 09:00:00",
       "data_fim": "2026-12-06 09:00:00",
       "descricao": "O STU Rio de Janeiro é um evento imperdível para os amantes do skate e da cultura urbana. O Rio de Janeiro se transformará na capital do skate, reunindo os melhores skatistas do Brasil e do mundo para competirem em manobras radicais e impressionantes. O evento contará com competições nas modalidades Street e Park, que são as mesmas que consagraram o skate como esporte olímpico. Além das competições, o STU Rio de Janeiro oferecerá uma programação completa com shows, apresentações culturais, oficinas de skate e muito mais.",
       "categoria": "esportivos",
@@ -807,7 +343,7 @@
       "categoria": "corporativos",
       "categoria_fonte": "heuristica",
       "url_visitrio": "https://visitrio.com.br/evento/i-encontro-brasileiro-de-mulheres-florestais-2026/",
-      "site_oficial": "https://www.sympla.com.br/evento/i-encontro-brasileiro-de-mulheres-florestais/3574505?utm_id=97760_v0_s00_e0_tv3_a1denngz215hqu&referrer=l.instagram.com&referrer=l.instagram.com",
+      "site_oficial": "http://sympla.com.br/evento/i-encontro-brasileiro-de-mulheres-florestais/3574505?utm_source=chatgpt.com&referrer=www.crea-rj.org.br",
       "local": "CEDAE",
       "contato": {
         "emails": [],
@@ -853,6 +389,127 @@
       "inteligencia": null,
       "primeiro_visto": "2026-11-02",
       "novo": false,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497326,
+      "titulo": "Festival Medieval do Aerotown 2026",
+      "slug": "festival-medieval-do-aerotown-2026",
+      "data_inicio": "2026-12-05 09:00:00",
+      "data_fim": "2026-12-06 09:00:00",
+      "descricao": "Festival Medieval do Aerotown – Uma Aventura Medieval na Barra da Tijuca! Prepare-se para viajar no tempo e viver uma experiência inesquecível! Nos dias 05 e 06 de dezembro de 2026, o Aerotown Power Center, na Barra da Tijuca, será transformado em um verdadeiro reino medieval, repleto de magia, cultura, música, gastronomia e aventuras para toda a família! A Feira Medieval Carioca convida você para dois dias de muita diversão, reunindo artistas, artesãos, músicos, dançarinos e apaixonados pelo universo medieval e fantástico em um ambiente cheio de encanto e experiências especiais.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/festival-medieval-do-aerotown-2026/",
+      "site_oficial": "https://www.sympla.com.br/evento/festival-medieval-do-aerotown-na-barra-da-tijuca-05-e-06-de-dezembro-13h-as-19h/3660638",
+      "local": "Aerotown Shopping",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Energia / Óleo e Gás",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Feira/convenção de grande formato.",
+        "publico_alvo": "engenheiros, operadoras e cadeia de óleo e gás",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de energia de grande porte. Abordar a organizadora com pacotes corporativos de hospedagem e locação de espaços; alto volume de participantes.",
+        "relevancia_b2b": 70,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497327,
+      "titulo": "Ferrugem — Sentimento 2026",
+      "slug": "ferrugem-sentimento-2026",
+      "data_inicio": "2026-12-05 09:00:00",
+      "data_fim": "2026-12-05 09:00:00",
+      "descricao": "A programação apresenta samba e pagode na gravação audiovisual do projeto Sentimento, em uma experiência presencial no Rio de Janeiro. A proposta é dirigida ao público interessado nessa expressão cultural e oferece uma oportunidade de acompanhar suas atrações ao vivo, em um encontro voltado à convivência e ao entretenimento.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/ferrugem-sentimento-2026/",
+      "site_oficial": "https://www.ticketmaster.com.br/event/ferrugem-qualistage",
+      "local": "Qualistage",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "ticketmaster"
+        ],
+        "status": "bloqueado"
+      },
+      "inteligencia": {
+        "segmento": "Tecnologia / Inovação",
+        "porte_estimado": "pequeno",
+        "porte_justificativa": "Evento de um dia.",
+        "publico_alvo": "profissionais de tecnologia, startups e investidores",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de tecnologia de pequeno porte. Oportunidade pontual de hospedagem e serviços; priorizar se houver contato direto.",
+        "relevancia_b2b": 40,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497328,
+      "titulo": "31ª edição do Trem do Samba — 2026",
+      "slug": "31a-edicao-do-trem-do-samba-2026",
+      "data_inicio": "2026-12-05 09:00:00",
+      "data_fim": "2026-12-05 09:00:00",
+      "descricao": "O Trem do Samba transforma a viagem entre a Central do Brasil e Oswaldo Cruz em uma celebração da música e da memória suburbana carioca. Idealizado por Marquinhos de Oswaldo Cruz, o encontro reúne sambistas, velhas guardas e público em apresentações na estação, rodas dentro dos vagões e shows pelas ruas do bairro. A 31ª edição mantém viva a homenagem a Paulo da Portela e às raízes populares do samba.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/31a-edicao-do-trem-do-samba-2026/",
+      "site_oficial": "https://www.trensrj.com.br/pt/avisos-e-novidades/trensrj-recebe-a-31-edicao-do-trem-do-samba?utm_source=chatgpt.com",
+      "local": "Vários locais",
+      "contato": {
+        "emails": [
+          "administrativo@ablp.com.br",
+          "comercial@ablp.com.br",
+          "comercial@eletromidia.com.br",
+          "financeiro@ablp.com.br",
+          "operacional2@ablp.com.br",
+          "operacional@ablp.com.br",
+          "sac@trensrj.com.br"
+        ],
+        "telefones": [
+          "(21) 3553-8393",
+          "(21) 97094-2761",
+          "0800 285 9796",
+          "0800 726 9494",
+          "08002859796",
+          "08007269494"
+        ],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "trensrj"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Corporativo / Geral",
+        "porte_estimado": "pequeno",
+        "porte_justificativa": "Evento de um dia.",
+        "publico_alvo": "público corporativo diversos setores",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de corporativo de pequeno porte. Oportunidade pontual de hospedagem e serviços; priorizar se houver contato direto.",
+        "relevancia_b2b": 30,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
       "no_feed": false,
       "local_coletado": true
     },
@@ -966,6 +623,158 @@
       "inteligencia": null,
       "primeiro_visto": "2026-10-19",
       "novo": false,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497325,
+      "titulo": "VII Conferência Internacional de Combate à Pirataria e Proteção da Propriedade Intelectual — 2026",
+      "slug": "vii-conferencia-internacional-de-combate-a-pirataria-e-protecao-da-propriedade-intelectual-2026",
+      "data_inicio": "2026-12-07 09:00:00",
+      "data_fim": "2026-12-08 09:00:00",
+      "descricao": "A VII Conferência Internacional de Combate à Pirataria e Proteção da Propriedade Intelectual reúne especialistas, autoridades e representantes institucionais para discutir desafios relacionados à falsificação, aos direitos autorais e à proteção de marcas. Com participação presencial na OABRJ e acompanhamento online, o encontro propõe aproximar profissionais de diferentes áreas e estimular a troca de conhecimentos sobre prevenção, fiscalização e enfrentamento às práticas que afetam consumidores, empresas e a economia.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/vii-conferencia-internacional-de-combate-a-pirataria-e-protecao-da-propriedade-intelectual-2026/",
+      "site_oficial": "https://www.sympla.com.br/evento/vii-conferencia-internacional-de-combate-a-pirataria-e-protecao-da-propriedade-intelectual/3624859?",
+      "local": "Ordem dos Advogados do Brasil - OAB RJ",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Finanças / Geral",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Evento internacional, 2 dias.",
+        "publico_alvo": "executivos financeiros, bancos e seguradoras",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de finanças de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 60,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497322,
+      "titulo": "X Simpósio Anual da Rede Fio-Câncer",
+      "slug": "x-simposio-anual-da-rede-fio-cancer",
+      "data_inicio": "2026-12-08 09:00:00",
+      "data_fim": "2026-12-09 09:00:00",
+      "descricao": "O simpósio reúne pesquisadores, profissionais de saúde, gestores e estudantes para compartilhar resultados e perspectivas sobre pesquisa, inovação e atenção ao câncer. A proposta é aproximar diferentes experiências e fortalecer a colaboração entre instituições, promovendo debates e intercâmbio de conhecimentos voltados aos desafios do enfrentamento da doença.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/x-simposio-anual-da-rede-fio-cancer/",
+      "site_oficial": "https://ppt.fiocruz.br/inscricoes-abertas-x-simposio-anual-da-rede-fio-cancer-26-10-a-13-11-26/?",
+      "local": "Cidade Universitária - Fundão",
+      "contato": {
+        "emails": [
+          "translacional_vppcb@fiocruz.br"
+        ],
+        "telefones": [
+          "+55 (21) 3885-1749"
+        ],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "ppt"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Oncologia",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Duração de 2 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de saúde de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 60,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497323,
+      "titulo": "5th International Symposium on Pharmacology 2026",
+      "slug": "5th-international-symposium-on-pharmacology-2026",
+      "data_inicio": "2026-12-08 09:00:00",
+      "data_fim": "2026-12-10 09:00:00",
+      "descricao": "O V International Symposium on Pharmacology and Medicinal Chemistry (ISPMeC) é um encontro científico internacional que reúne pesquisadores, estudantes e profissionais das áreas de farmacologia e química medicinal para discutir avanços na descoberta, desenvolvimento e avaliação de novos medicamentos. Realizado em conjunto com o I Congresso Latino-Americano de Química Medicinal (LACMeC), o evento promove conferências, apresentações de pesquisas e atividades de intercâmbio científico, fortalecendo a colaboração entre instituições acadêmicas, centros de pesquisa e a indústria farmacêutica.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/5th-international-symposium-on-pharmacology-2026/",
+      "site_oficial": "https://www.ispmec.com/?",
+      "local": "South American Copacabana Hotel",
+      "contato": {
+        "emails": [
+          "alaqmed.association@gmail.com",
+          "simposiointernacionalppgfqm@gmail.com"
+        ],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "ispmec"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Geral",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 3 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de saúde de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497324,
+      "titulo": "1st Latin American Congress of Medicinal Chemistry 2026",
+      "slug": "1st-latin-american-congress-of-medicinal-chemistry-2026",
+      "data_inicio": "2026-12-08 09:00:00",
+      "data_fim": "2026-12-10 09:00:00",
+      "descricao": "O 1st Latin American Congress of Medicinal Chemistry (LACMeC) é um congresso científico internacional dedicado ao avanço da química medicinal e à integração da comunidade científica latino-americana. Organizado pela Associação Latino-Americana de Química Medicinal (ALAQMed), o encontro reúne pesquisadores, estudantes e profissionais da indústria farmacêutica para discutir inovação em saúde, descoberta e desenvolvimento de medicamentos, farmacologia, biologia molecular e modelagem computacional. Realizado em conjunto com o 5th International Symposium on Pharmacology and Medicinal Chemistry (ISPMeC), o evento promove conferências, apresentações científicas e intercâmbio de conhecimentos entre especialistas nacionais e internacionais.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/1st-latin-american-congress-of-medicinal-chemistry-2026/",
+      "site_oficial": "https://www.ispmec.com/?",
+      "local": "South American Copacabana Hotel",
+      "contato": {
+        "emails": [
+          "alaqmed.association@gmail.com",
+          "simposiointernacionalppgfqm@gmail.com"
+        ],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "ispmec"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Geral",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 3 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de saúde de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
       "no_feed": false,
       "local_coletado": true
     },
@@ -1254,6 +1063,31 @@
       "local_coletado": true
     },
     {
+      "id": 497321,
+      "titulo": "Encontro de Natal — O Maior Encontro do Samba | Copacabana 2026",
+      "slug": "encontro-de-natal-o-maior-encontro-do-samba-copacabana-2026",
+      "data_inicio": "2026-12-26 09:00:00",
+      "data_fim": "2026-12-26 09:00:00",
+      "descricao": "Zeca Pagodinho, Alcione e Jorge Aragão levam a Copacabana o espetáculo O Maior Encontro do Samba, atração principal do Encontro de Natal. Gratuita e ao ar livre, a apresentação reúne sucessos dos três artistas e celebra diferentes gerações do samba brasileiro. Com DJs na abertura e no encerramento, o evento acontece no Palco Rio e inaugura as comemorações do Rio Réveillon 2027, aproximando moradores e turistas na orla carioca.",
+      "categoria": "esportivos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/encontro-de-natal-o-maior-encontro-do-samba-copacabana-2026/",
+      "site_oficial": "https://billboard.com.br/zeca-pagodinho-alcione-jorge-aragao-reveillon-rio/?",
+      "local": "Praia de Copacabana",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
       "id": 496852,
       "titulo": "Rio Maravilha Seasons 2026",
       "slug": "rio-maravilha-seasons-2026",
@@ -1279,12 +1113,48 @@
       "local_coletado": true
     },
     {
+      "id": 497320,
+      "titulo": "Alok no Museu do Amanhã – Rave The World",
+      "slug": "alok-no-museu-do-amanha-rave-the-world",
+      "data_inicio": "2026-12-30 09:00:00",
+      "data_fim": "2026-12-30 09:00:00",
+      "descricao": "Alok leva o Rave The World à área externa do Museu do Amanhã para uma noite dedicada à música eletrônica, diante da Baía de Guanabara. A apresentação abre o Festival de Verão do Rio e combina a identidade da cultura rave com recursos audiovisuais e cenografia. Com abertura às 21h de 30 de dezembro, a festa prevê dez horas de programação, participação de outros DJs e setores de Pista e Open Bar.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/alok-no-museu-do-amanha-rave-the-world/",
+      "site_oficial": "https://q2ingressos.com.br/events/rave-the-world",
+      "local": "Museu do Amanhã",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "q2ingressos"
+        ],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Tecnologia / Inovação",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Evento internacional, 1 dias.",
+        "publico_alvo": "profissionais de tecnologia, startups e investidores",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de tecnologia de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 60,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
       "id": 495710,
       "titulo": "Corrida de Vera Cruz 2026",
       "slug": "corrida-de-vera-cruz-2026",
       "data_inicio": "2026-12-31 09:00:00",
       "data_fim": "2026-12-31 09:00:00",
-      "descricao": "O seu Réveillon no Rio começa no asfalto! Em 31 de dezembro, celebre a renovação na Corrida de Vera Cruz 2026. Viva a energia única de correr na orla mais famosa do mundo e abra o novo ciclo com um cenário cinematográfico.31 de Dezembro de 2026, 15k e 7,5k . Copacabana, Aterro.",
+      "descricao": "O seu Réveillon no Rio começa no asfalto! Em 31 de dezembro, celebre a renovação na Corrida de Vera Cruz 2026. Viva a energia única de correr na orla mais famosa do mundo e abra o novo ciclo com um cenário cinematográfico.31 de Dezembro de 2026, 15k e 7,5k . Largada em Copacabana e chegada Aterro.",
       "categoria": "esportivos",
       "categoria_fonte": "visitrio",
       "url_visitrio": "https://visitrio.com.br/evento/corrida-de-vera-cruz-2026/",
@@ -2033,6 +1903,31 @@
       "local_coletado": true
     },
     {
+      "id": 497318,
+      "titulo": "II Jogos Nacionais da Advocacia",
+      "slug": "ii-jogos-nacionais-da-advocacia",
+      "data_inicio": "2027-05-03 09:00:00",
+      "data_fim": "2027-05-09 09:00:00",
+      "descricao": "Os II Jogos Nacionais da Advocacia reúnem profissionais de diferentes estados em uma programação dedicada ao esporte, à saúde e à integração da categoria. Com disputas em 15 modalidades individuais e coletivas, o evento promove convivência, espírito de equipe e bem-estar. Organizada pela Concad, com a Caarj como anfitriã, a edição de 2027 acontece de 3 a 9 de maio, na Barra da Tijuca, com espaços de competição a divulgar.",
+      "categoria": "esportivos",
+      "categoria_fonte": "visitrio",
+      "url_visitrio": "https://visitrio.com.br/evento/ii-jogos-nacionais-da-advocacia/",
+      "site_oficial": "https://www.oab.org.br/noticia/64834/25-cnab-conselho-federal-anuncia-maior-evento-esportivo-da-advocacia-brasileira",
+      "local": "Vários locais",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
       "id": 496412,
       "titulo": "44° Congresso de Cardiologia da SOCERJ",
       "slug": "44-congresso-de-cardiologia-da-socerj",
@@ -2713,6 +2608,42 @@
       "local_coletado": true
     },
     {
+      "id": 497317,
+      "titulo": "MEDGEO 2027 — 12ª Conferência Internacional de Geologia Médica",
+      "slug": "medgeo-2027-12a-conferencia-internacional-de-geologia-medica",
+      "data_inicio": "2027-08-01 09:00:00",
+      "data_fim": "2027-08-07 09:00:00",
+      "descricao": "A MEDGEO’27 — 12ª Conferência Internacional de Geologia Médica acontece de 1º a 7 de agosto de 2027, no Fórum de Ciência e Cultura da UFRJ, no Flamengo. O encontro reúne pesquisadores, profissionais e estudantes para discutir como os processos geológicos e as condições ambientais influenciam a saúde humana. A programação prevista contempla cursos, intercâmbio científico e atividades de campo, abordando temas como poluição, mineração, mudanças climáticas, segurança alimentar e avaliação de riscos ambientais.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/medgeo-2027-12a-conferencia-internacional-de-geologia-medica/",
+      "site_oficial": "https://www.even3.com.br/28548_medgeo/",
+      "local": "Fórum de Ciência e Cultura da UFRJ",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Geral",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 7 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [
+          "MEDGEO"
+        ],
+        "angulo_comercial": "Evento de saúde de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
       "id": 496575,
       "titulo": "Congresso da Societas Liturgica 2027",
       "slug": "congresso-da-societas-liturgica-2027",
@@ -3138,6 +3069,581 @@
       "primeiro_visto": "2026-09-21",
       "novo": false,
       "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 497316,
+      "titulo": "15º Mutirão Brasileiro de Comunicação — Muticom 2028",
+      "slug": "15o-mutirao-brasileiro-de-comunicacao-muticom-2028",
+      "data_inicio": "2028-07-20 09:00:00",
+      "data_fim": "2028-07-23 09:00:00",
+      "descricao": "O Muticom reúne agentes pastorais, comunicadores, pesquisadores e estudantes para refletir sobre a comunicação eclesial e suas relações com a sociedade. O encontro busca favorecer a troca de experiências, a formação e o diálogo entre participantes de diferentes regiões do país, articulando práticas de comunicação, pesquisa e ação comunitária.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/15o-mutirao-brasileiro-de-comunicacao-muticom-2028/",
+      "site_oficial": "https://www.cnbb.org.br/a-arquidiocese-do-rio-de-janeiro-sediara-o-15o-mutirao-brasileiro-de-comunicacao/",
+      "local": "PUC RIO",
+      "contato": {
+        "emails": [],
+        "telefones": [
+          "(61) 2103-8300",
+          "(99) 9999-9999"
+        ],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "cnbb"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Ciência / Acadêmico",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Duração de 4 dias.",
+        "publico_alvo": "pesquisadores e academia",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de ciência de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 50,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-11-30",
+      "novo": true,
+      "no_feed": false,
+      "local_coletado": true
+    },
+    {
+      "id": 496524,
+      "titulo": "ICEC World Congresses & Council Meetings",
+      "slug": "icec-world-congresses-council-meetings",
+      "data_inicio": "2026-11-23 09:00:00",
+      "data_fim": "2026-11-26 09:00:00",
+      "descricao": "O ICEC World Congress reúne engenheiros, pesquisadores, gestores de projetos, especialistas em custos, representantes da indústria e integrantes das associações vinculadas ao International Cost Engineering Council. A programação promove a troca internacional de experiências sobre planejamento, orçamento, controle de custos, gerenciamento de riscos, produtividade, infraestrutura e novas tecnologias aplicadas à gestão de projetos. A edição de 2026 contará com conteúdo técnico, debates e oportunidades de relacionamento entre profissionais brasileiros e estrangeiros. Dia aberto ao público 24/11.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/icec-world-congresses-council-meetings/",
+      "site_oficial": "https://www.sympla.com.br/evento/icec-world-congress-2026/3509704",
+      "local": null,
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Ciência / Acadêmico",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 4 dias.",
+        "publico_alvo": "pesquisadores e academia",
+        "empresas_citadas": [
+          "ICEC"
+        ],
+        "angulo_comercial": "Evento de ciência de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-09-21",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 494311,
+      "titulo": "II Seminário de Estudos sobre o Estado do Rio de Janeiro",
+      "slug": "ii-seminario-de-estudos-sobre-o-estado-do-rio-de-janeiro",
+      "data_inicio": "2026-11-24 09:00:00",
+      "data_fim": "2026-11-26 09:00:00",
+      "descricao": "Com o tema “Pensando o território fluminense”, o II Seminário de Estudos sobre o Estado do Rio de Janeiro (II SEERJ) tem como objetivo reunir a comunidade técnico-científica das instituições de ensino e pesquisa localizadas no território fluminense, a fim de promover debates com a sociedade civil sobre os desafios impostos ao desenvolvimento socioeconômico, cultural, político e ambiental do estado do Rio de Janeiro. O seminário acontecerá de 24 a 26 de novembro no Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ). Nesses dias, serão realizadas palestras em mesas compostas por especialistas convidados e, ainda, sessões temáticas organizadas com base em trabalhos selecionados pela Comissão Científica do evento.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/ii-seminario-de-estudos-sobre-o-estado-do-rio-de-janeiro/",
+      "site_oficial": "https://friperj.rio/ii-seerj/",
+      "local": "CEFET/RJ",
+      "contato": {
+        "emails": [
+          "friperj@friperj.rio"
+        ],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "friperj"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Ciência / Acadêmico",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Duração de 3 dias.",
+        "publico_alvo": "pesquisadores e academia",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de ciência de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 50,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 495715,
+      "titulo": "Cities of Tomorrow 2026",
+      "slug": "cities-of-tomorrow-2026",
+      "data_inicio": "2026-11-25 09:00:00",
+      "data_fim": "2026-11-26 09:00:00",
+      "descricao": "O Cities of Tomorrow 2026, da Assespro.Rio, é um evento voltado à discussão sobre o futuro das cidades, inovação urbana e tecnologia aplicada à gestão pública e privada. A proposta é reunir empresas de tecnologia, gestores públicos, especialistas, startups, lideranças do setor produtivo e representantes de instituições para debater soluções digitais capazes de tornar as cidades mais inteligentes, eficientes, sustentáveis e conectadas. A programação deve abordar temas como cidades inteligentes, mobilidade urbana, governo digital, infraestrutura tecnológica, dados, inteligência artificial, segurança, conectividade, sustentabilidade, energia, inovação pública e transformação digital dos serviços urbanos. O evento tem perfil corporativo e institucional, funcionando como espaço de conteúdo, relacionamento e geração de oportunidades entre empresas de TIC, governo e organizações interessadas no desenvolvimento urbano.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/cities-of-tomorrow-2026/",
+      "site_oficial": "https://assespro.rio/citiesoftomorrow2026",
+      "local": "Centro de Convenções RB1",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "assespro"
+        ],
+        "status": "erro"
+      },
+      "inteligencia": {
+        "segmento": "Energia / Óleo e Gás",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Duração de 2 dias.",
+        "publico_alvo": "engenheiros, operadoras e cadeia de óleo e gás",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de energia de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 50,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496420,
+      "titulo": "Congresso Brasileiro de Medicina de Emergência 2026",
+      "slug": "congresso-brasileiro-de-medicina-de-emergencia-2026",
+      "data_inicio": "2026-11-25 09:00:00",
+      "data_fim": "2026-11-28 09:00:00",
+      "descricao": "🩺 CBMEDE 2026 – Congresso Brasileiro de Medicina de Emergência De 25 a 28 de novembro de 2026, o Rio de Janeiro recebe o X Congresso Brasileiro de Medicina de Emergência – Adulto e Pediátrica (CBMEDE 2026). O evento reunirá profissionais e especialistas de todo o país para quatro dias de atualização científica, troca de experiências, palestras, workshops e atividades práticas na área de medicina de emergência. 📍 Local: Windsor Barra Hotel – Barra da Tijuca, Rio de Janeiro.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/congresso-brasileiro-de-medicina-de-emergencia-2026/",
+      "site_oficial": "https://cbmede2026.com.br/",
+      "local": "Centro de Convenções & Hotéis Windsor",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "cbmede2026"
+        ],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Geral",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 4 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de saúde de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-09-14",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496421,
+      "titulo": "Festival Arpo Arte 2026",
+      "slug": "festival-arpo-arte-2026",
+      "data_inicio": "2026-11-25 09:00:00",
+      "data_fim": "2026-11-29 09:00:00",
+      "descricao": "ARPOARTE reúne arte popular e artesanato brasileiro no Píer Mauá O Rio de Janeiro recebe, de 25 a 29 de novembro de 2026, a primeira edição do ARPOARTE – Festival de Arte Popular e Artesanato Brasileiro. Realizado no Píer Mauá, o evento reunirá artesãos, mestres, associações e cooperativas de diferentes regiões do país. O público poderá conhecer e valorizar a diversidade da produção artesanal brasileira, com trabalhos que representam saberes tradicionais, identidades culturais e expressões contemporâneas. Uma oportunidade para descobrir peças autorais, apoiar os artesãos e celebrar a riqueza cultural do Brasil.",
+      "categoria": "culturais",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/festival-arpo-arte-2026/",
+      "site_oficial": "https://www.instagram.com/arpoarte.rio/",
+      "local": "Pier Mauá",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-09-14",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496890,
+      "titulo": "XXI Assembleia Geral Intermediária da ODUCAL",
+      "slug": "xxi-assembleia-geral-intermediaria-da-oducal",
+      "data_inicio": "2026-11-25 09:00:00",
+      "data_fim": "2026-11-27 09:00:00",
+      "descricao": "A assembleia reúne reitores e lideranças de universidades católicas da América Latina e do Caribe para discutir educação superior e cooperação institucional. A programação inclui conferências, painéis e oficinas sobre gestão, internacionalização, comunicação e inteligência artificial, além de momentos deliberativos voltados à atuação conjunta das instituições integrantes da organização.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/xxi-assembleia-geral-intermediaria-da-oducal/",
+      "site_oficial": "https://eventos.puc-rio.br/oducal/programacao/detalhes/1351",
+      "local": "PUC RIO",
+      "contato": {
+        "emails": [
+          "asamblea.oducal@puc-rio.br"
+        ],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "eventos"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Tecnologia / Inovação",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 3 dias.",
+        "publico_alvo": "profissionais de tecnologia, startups e investidores",
+        "empresas_citadas": [
+          "ODUCAL"
+        ],
+        "angulo_comercial": "Evento de tecnologia de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-10-26",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496736,
+      "titulo": "23º Congresso Rio de Transportes",
+      "slug": "23o-congresso-rio-de-transportes",
+      "data_inicio": "2026-11-26 09:00:00",
+      "data_fim": "2026-11-27 09:00:00",
+      "descricao": "O Congresso Rio de Transportes reúne pesquisadores, profissionais, gestores públicos e empresas para discutir pesquisa e desenvolvimento no setor de transportes. Com realização híbrida no Museu do Amanhã, o encontro aproxima produção acadêmica e desafios profissionais, contribuindo para a troca de conhecimentos e o debate sobre mobilidade.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/23o-congresso-rio-de-transportes/",
+      "site_oficial": "https://www.riodetransportes.org.br/",
+      "local": "Museu do Amanhã",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "riodetransportes"
+        ],
+        "status": "sem_contato"
+      },
+      "inteligencia": {
+        "segmento": "Ciência / Acadêmico",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Evento internacional, 2 dias.",
+        "publico_alvo": "pesquisadores e academia",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de ciência de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 60,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-10-12",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496734,
+      "titulo": "5º Congresso Internacional da ISESS — International Society of Endoscopic Spine Surgery",
+      "slug": "5o-congresso-internacional-da-isess-international-society-of-endoscopic-spine-surgery",
+      "data_inicio": "2026-11-27 09:00:00",
+      "data_fim": "2026-11-28 09:00:00",
+      "descricao": "O 5º Congresso Internacional da International Society of Endoscopic Spine Surgery — ISESS, que acontecerá pela primeira vez fora da Ásia. Durante dois dias, médicos, residentes, estudantes, pesquisadores e representantes da indústria participarão de conferências, mesas-redondas, apresentações de trabalhos científicos e debates sobre cirurgia endoscópica da coluna, técnicas minimamente invasivas, deformidades, tumores, trauma vertebral, complicações cirúrgicas e novas tecnologias. A programação também abordará inteligência artificial, robótica, navegação cirúrgica e realidade aumentada aplicadas ao tratamento da coluna.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/5o-congresso-internacional-da-isess-international-society-of-endoscopic-spine-surgery/",
+      "site_oficial": "https://sincol2026.softaliza.com.br/contato",
+      "local": "Windsor Marapendi Hotel",
+      "contato": {
+        "emails": [
+          "contato@eventosincol.com.br"
+        ],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "sincol2026"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Oncologia",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Evento internacional, 2 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [
+          "ISESS"
+        ],
+        "angulo_comercial": "Evento de saúde de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 70,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-10-12",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496735,
+      "titulo": "SINCOL 2026 — Simpósio Internacional de Coluna",
+      "slug": "sincol-2026-simposio-internacional-de-coluna",
+      "data_inicio": "2026-11-27 09:00:00",
+      "data_fim": "2026-11-28 09:00:00",
+      "descricao": "O SINCOL 2026 — Simpósio Internacional de Coluna celebrará os 20 anos do encontro reunindo especialistas em neurocirurgia, ortopedia e tratamentos das patologias da coluna vertebral. A edição será realizada conjuntamente com o 5º Congresso Internacional da International Society of Endoscopic Spine Surgery — ISESS, que acontecerá pela primeira vez fora da Ásia. Durante dois dias, médicos, residentes, estudantes, pesquisadores e representantes da indústria participarão de conferências, mesas-redondas, apresentações de trabalhos científicos e debates sobre cirurgia endoscópica da coluna, técnicas minimamente invasivas, deformidades, tumores, trauma vertebral, complicações cirúrgicas e novas tecnologias. A programação também abordará inteligência artificial, robótica, navegação cirúrgica e realidade aumentada aplicadas ao tratamento da coluna.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/sincol-2026-simposio-internacional-de-coluna/",
+      "site_oficial": "https://sincol2026.softaliza.com.br/contato",
+      "local": "Windsor Marapendi Hotel",
+      "contato": {
+        "emails": [
+          "contato@eventosincol.com.br"
+        ],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "sincol2026"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Saúde / Neurologia",
+        "porte_estimado": "médio",
+        "porte_justificativa": "Evento internacional, 2 dias.",
+        "publico_alvo": "profissionais de saúde e indústria farmacêutica",
+        "empresas_citadas": [
+          "SINCOL"
+        ],
+        "angulo_comercial": "Evento de saúde de médio porte. Oferecer hospedagem e experiências para participantes de fora do Rio; contato com a produtora pode render parceria recorrente.",
+        "relevancia_b2b": 70,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-10-12",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 496889,
+      "titulo": "Rio Finance Meeting 2026",
+      "slug": "rio-finance-meeting-2026",
+      "data_inicio": "2026-11-27 09:00:00",
+      "data_fim": "2026-11-27 09:00:00",
+      "descricao": "O Rio Finance Meeting reúne pesquisadores, pós-graduandos e profissionais do mercado financeiro para apresentar estudos e discutir finanças. Organizado pela FGV EMAp em parceria com a COPPEAD/UFRJ, o encontro contempla temas como bancos, ativos, empresas, fintechs e finanças sustentáveis, com inscrições gratuitas e foco na colaboração entre academia e mercado.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/rio-finance-meeting-2026/",
+      "site_oficial": "https://emap.fgv.br/eventos/rio-finance-meeting-2026-rfm-2026",
+      "local": "FGV EMAp",
+      "contato": {
+        "emails": [
+          "emap@fgv.br",
+          "eventos.emap@fgv.br"
+        ],
+        "telefones": [
+          "+55 21 3799-5917",
+          "+55-21-3799-5917"
+        ],
+        "whatsapp": [],
+        "produtoras_inferidas": [
+          "emap"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Finanças / Geral",
+        "porte_estimado": "pequeno",
+        "porte_justificativa": "Evento de um dia.",
+        "publico_alvo": "executivos financeiros, bancos e seguradoras",
+        "empresas_citadas": [],
+        "angulo_comercial": "Evento de finanças de pequeno porte. Oportunidade pontual de hospedagem e serviços; priorizar se houver contato direto.",
+        "relevancia_b2b": 40,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-10-26",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 495479,
+      "titulo": "Clássicos do Brasil 2026",
+      "slug": "classicos-do-brasil-2026",
+      "data_inicio": "2026-11-28 09:00:00",
+      "data_fim": "2026-12-06 09:00:00",
+      "descricao": "O Clássicos do Brasil é um festival musical focado em grandes nomes da música brasileira, discos clássicos, nostalgia musical, MPB, rock nacional, reggae brasileiro, samba e brasilidade. O projeto trabalha shows temáticos e apresentações dedicadas a álbuns históricos da música nacional. Dos dias 28/11 a 06/12 na Marina da Glória.",
+      "categoria": "culturais",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/classicos-do-brasil-2026/",
+      "site_oficial": "https://www.classicosdobrasilfestival.com.br/",
+      "local": "AXIA Marina da Glória",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 495090,
+      "titulo": "XXX Congresso Latino-Americano de Auditoria Interna – CLAI 2026",
+      "slug": "xxx-congresso-latino-americano-de-auditoria-interna-clai-2026",
+      "data_inicio": "2026-11-29 09:00:00",
+      "data_fim": "2026-12-01 09:00:00",
+      "descricao": "O CLAI conecta profissionais, lideranças e especialistas de toda a América Latina e de outros países, promovendo debates estratégicos sobre governança, gestão de riscos, controles internos, inovação e o futuro da auditoria interna em um ambiente cada vez mais complexo e dinâmico.",
+      "categoria": "corporativos",
+      "categoria_fonte": "heuristica",
+      "url_visitrio": "https://visitrio.com.br/evento/xxx-congresso-latino-americano-de-auditoria-interna-clai-2026/",
+      "site_oficial": "https://www.clai2026.com.br/",
+      "local": "Centro de Convenções & Hotéis Windsor",
+      "contato": {
+        "emails": [
+          "clai@iiabrasil.org.br"
+        ],
+        "telefones": [],
+        "whatsapp": [
+          "5511959330031"
+        ],
+        "produtoras_inferidas": [
+          "clai2026"
+        ],
+        "status": "coletado"
+      },
+      "inteligencia": {
+        "segmento": "Finanças / Geral",
+        "porte_estimado": "grande",
+        "porte_justificativa": "Evento internacional, 3 dias.",
+        "publico_alvo": "executivos financeiros, bancos e seguradoras",
+        "empresas_citadas": [
+          "CLAI"
+        ],
+        "angulo_comercial": "Evento de finanças de grande porte com público internacional. Priorizar: pacotes de hospedagem para delegações, tours e experiências para acompanhantes, e proposta para a organização do evento.",
+        "relevancia_b2b": 80,
+        "_fonte": "heuristica"
+      },
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 495264,
+      "titulo": "FLA RUN 2026 – ETAPA II",
+      "slug": "fla-run-2026-etapa-ii",
+      "data_inicio": "2026-11-29 09:00:00",
+      "data_fim": "2026-11-29 09:00:00",
+      "descricao": "Torcedor Rubro-Negro, Após o grande sucesso da FLA RUN, a corrida oficial do Flamengo, no primeiro semestre, temos encontro marcado para novembro. Dia 29/11, nossa concentração flamenguista se reúne no Aterro do Flamengo, que estará repleto de atrações e energia contagiante.",
+      "categoria": "esportivos",
+      "categoria_fonte": "visitrio",
+      "url_visitrio": "https://visitrio.com.br/evento/fla-run-2026-etapa-ii/",
+      "site_oficial": "https://www.ticketsports.com.br/e/fla-run-2026-etapa-ii-86031",
+      "local": "Aterro do Flamengo",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 495713,
+      "titulo": "Desafio Energia Petrobras – Travessia – Rio de Janeiro 2026",
+      "slug": "desafio-energia-petrobras-travessia-rio-de-janeiro-2026",
+      "data_inicio": "2026-11-29 09:00:00",
+      "data_fim": "2026-11-29 09:00:00",
+      "descricao": "O Desafio Energia Petrobras é um projeto esportivo multimodal que conecta corrida de rua, passeio ciclístico e travessia aquática sob um mesmo conceito: transformar energia em movimento. Presente em diferentes cidades, o projeto integra esporte e ocupação urbana, incentivando hábitos de vida mais ativos por meio do movimento. Dia 29/11 . Local a definir.",
+      "categoria": "esportivos",
+      "categoria_fonte": "visitrio",
+      "url_visitrio": "https://visitrio.com.br/evento/desafio-energia-petrobras-travessia-rio-de-janeiro-2026/",
+      "site_oficial": "https://www.runningland.com.br/desafio-energia-petrobras-travessia-rio-de-janeiro-2026",
+      "local": "a definir. Data 29/11/2026 a 29/11/2026 Local A definir",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 495714,
+      "titulo": "T&F Experience – Etapa RJ 2026",
+      "slug": "tf-experience-etapa-rj",
+      "data_inicio": "2026-11-29 09:00:00",
+      "data_fim": "2026-11-29 09:00:00",
+      "descricao": "Voltar para T&F Experience Rio de Janeiro Sobre a Prova Porto Track&Field Experience Running é o jeito TFSports de colocar você em movimento com corridas que vão além do nosso tradicional circuito. Eventos que exploram todo o Brasil, passando por cidades grandes, pequenas, parques estaduais e outros destinos! Uma experiência única e diferenciada. Apresentamos o Porto Track&Field Experience Running | Porto Rio de Janeiro, que vai te levar para correr nas modalidades de 5km e 10km, em Copacabana, na cidade do Rio de Janeiro. Todos os participantes que concluírem a prova receberão medalha de participação. Premiados do 1º ao 5º na categoria Geral: feminino e masculino de 5km e 10km. CONSULTE VALORES E MAIS INFORMAÇÕES NO APP TFSPORTS",
+      "categoria": "esportivos",
+      "categoria_fonte": "visitrio",
+      "url_visitrio": "https://visitrio.com.br/evento/tf-experience-etapa-rj/",
+      "site_oficial": "https://www.tfsports.com.br/tf-experience/experience-185/",
+      "local": "Praia de Copacabana",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-07-08",
+      "novo": false,
+      "no_feed": true,
+      "local_coletado": true
+    },
+    {
+      "id": 497045,
+      "titulo": "Corrida e Caminhada Piratas do Asfalto 2026",
+      "slug": "corrida-e-caminhada-piratas-do-asfalto-2026",
+      "data_inicio": "2026-11-29 09:00:00",
+      "data_fim": "2026-11-29 09:00:00",
+      "descricao": "Corrida e caminhada de 4 km no Parque Madureira, com caráter beneficente e arrecadação de alimentos em apoio aos projetos Coração Que Ajuda e Café na Tenda.",
+      "categoria": "esportivos",
+      "categoria_fonte": "visitrio",
+      "url_visitrio": "https://visitrio.com.br/evento/corrida-e-caminhada-piratas-do-asfalto-2026/",
+      "site_oficial": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADAS+PIRATAS+DO+ASFALTO-87552",
+      "local": "Parque de Madureira",
+      "contato": {
+        "emails": [],
+        "telefones": [],
+        "whatsapp": [],
+        "produtoras_inferidas": [],
+        "status": "nao_coletado"
+      },
+      "inteligencia": null,
+      "primeiro_visto": "2026-11-02",
+      "novo": false,
+      "no_feed": true,
       "local_coletado": true
     },
     {
